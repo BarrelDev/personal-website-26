@@ -3,8 +3,9 @@ title: "Software Engineer"
 organization: "ScottyLabs"
 location: "Pittsburgh, PA"
 startDate: 2025-09-09
-current: true
-description: "Working on cmucourses.com website backend, developing student schedule creation heuristic."
+endDate: 2026-05-05
+current: false
+description: "Worked on cmucourses.com website backend, developing student schedule creation heuristic."
 highlights:
   - "Developed backend services using Rust and TypeScript"
   - "Supporting over 5,000 weekly active users"
