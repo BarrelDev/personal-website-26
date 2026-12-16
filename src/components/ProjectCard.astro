@@ -57,7 +57,7 @@ const colorClass = categoryColors[category] || categoryColors.other;
 	<div class="p-6 space-y-4">
 		<!-- Category Badge -->
 		<span class={`inline-block px-3 py-1 text-xs font-semibold rounded-full border capitalize ${colorClass}`}>
-			{category}
+			{category === 'ml' ? 'AI/ML' : category}
 		</span>
 
 		<!-- Title & Description -->
